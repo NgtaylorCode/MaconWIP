@@ -1,0 +1,454 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Business & Economic Development | Macon County</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+
+        /* BUSINESS HERO */
+
+        .business-hero {
+            min-height: 320px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 45px 20px;
+
+            background:
+                linear-gradient(
+                    rgba(27, 42, 74, 0.70),
+                    rgba(27, 42, 74, 0.70)
+                ),
+                url("images/departments-mountains.jpg");
+
+            background-size: cover;
+            background-position: center;
+            color: white;
+        }
+
+        .business-hero .eyebrow {
+            color: #D5EBDD;
+        }
+
+        .business-hero h2 {
+            font-size: 40px;
+            margin: 10px 0;
+            color: white;
+        }
+
+        .business-hero p:last-child {
+            max-width: 650px;
+        }
+
+
+        /* BUSINESS INTRODUCTION */
+
+        .business-intro {
+            padding: 65px 30px;
+        }
+
+        .business-intro .content-layout {
+            max-width: 1050px;
+            margin: auto;
+            gap: 45px;
+        }
+
+        .business-intro .eyebrow {
+            margin-bottom: 12px;
+        }
+
+
+        /* BUSINESS INFORMATION CARDS */
+
+        .business-section {
+            background-color: #E8EAED;
+            padding: 55px 25px 60px;
+        }
+
+        .business-section .section-heading {
+            margin-bottom: 35px;
+        }
+
+        .business-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 30px;
+            max-width: 1050px;
+            margin: 0 auto;
+        }
+
+        .business-grid .info-card {
+            width: 100%;
+            min-height: 340px;
+            padding: 35px 25px;
+            text-align: center;
+            align-items: center;
+            justify-content: flex-start;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+        }
+
+        .business-grid .info-card:hover {
+            transform: translateY(-4px);
+        }
+
+        .business-grid .card-icon {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .business-grid .info-card h3 {
+            font-size: 21px;
+            margin: 12px 0;
+        }
+
+        .business-grid .info-card p {
+            font-size: 15px;
+            line-height: 1.7;
+            margin: 0;
+            text-align: center;
+        }
+
+
+        /* CARD LINKS */
+
+        .business-grid .card-link {
+            display: block;
+            width: 100%;
+            text-align: right;
+            color: #3A8063;
+            font-weight: bold;
+            font-size: 15px;
+            margin-top: auto;
+            padding-top: 25px;
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+
+        .business-grid .card-link:hover {
+            color: #1B2A4A;
+            text-decoration: underline;
+        }
+
+        .business-grid .card-link span {
+            display: inline-block;
+            transition: transform 0.2s ease;
+        }
+
+        .business-grid .card-link:hover span {
+            transform: translateX(5px);
+        }
+
+
+        /* BUSINESS WELCOME */
+
+        .business-welcome {
+            background-color: white;
+            text-align: center;
+            padding: 45px 20px;
+        }
+
+        .business-welcome .welcome-content {
+            max-width: 750px;
+            margin: auto;
+        }
+
+        .business-welcome .eyebrow {
+            margin-bottom: 8px;
+        }
+
+        .business-welcome h2 {
+            color: #1B2A4A;
+            font-size: 27px;
+            margin-bottom: 10px;
+        }
+
+
+        /* TABLET */
+
+        @media (max-width: 850px) {
+
+            .business-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                max-width: 700px;
+            }
+
+        }
+
+
+        /* MOBILE */
+
+        @media (max-width: 650px) {
+
+            .business-hero {
+                min-height: 270px;
+            }
+
+            .business-hero h2 {
+                font-size: 30px;
+            }
+
+            .business-intro {
+                padding: 45px 20px;
+            }
+
+            .business-grid {
+                grid-template-columns: 1fr;
+                max-width: 430px;
+            }
+
+            .business-grid .info-card {
+                min-height: 280px;
+                padding: 30px 25px;
+            }
+
+            .business-section {
+                padding: 40px 18px;
+            }
+
+            .business-welcome {
+                padding: 35px 20px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header class="site-header">
+
+    <div class="header-content">
+
+        <a href="index.html" class="logo">
+
+            <div class="logo-icon">
+                <img src="images/mock-macon-county-north-carolina.png"
+                     alt="Macon County Logo">
+            </div>
+
+            <div>
+                <h1>MACON COUNTY</h1>
+                <p>NORTH CAROLINA</p>
+            </div>
+
+        </a>
+
+    </div>
+
+    <nav class="main-nav" aria-label="Main navigation">
+
+        <a href="index.html">Home</a>
+        <a href="government.html">Government</a>
+        <a href="departments.html">Departments</a>
+        <a href="services.html">County Services</a>
+        <a href="residents.html">Residents</a>
+        <a href="business.html" class="active">Business</a>
+
+    </nav>
+
+</header>
+
+
+<main>
+
+    <!-- BUSINESS HERO -->
+
+    <section class="business-hero">
+
+        <p class="eyebrow">MACON COUNTY</p>
+
+        <h2>Business & Economic Development</h2>
+
+        <p>
+            Explore opportunities and resources for businesses in Macon County.
+        </p>
+
+    </section>
+
+
+    <!-- ABOUT BUSINESS RESOURCES -->
+
+    <section class="section business-intro">
+
+        <div class="content-layout">
+
+            <div>
+
+                <p class="eyebrow">GROWING TOGETHER</p>
+
+                <h2>Supporting Local Business</h2>
+
+                <p>
+                    Local businesses play an important role in
+                    strengthening Macon County's economy and
+                    supporting the community.
+                </p>
+
+                <p>
+                    This section provides information for business
+                    owners, entrepreneurs, and individuals interested
+                    in economic development.
+                </p>
+
+            </div>
+
+            <div class="side-highlight">
+
+                <h3>Building Opportunity</h3>
+
+                <p>
+                    Discover resources that support business growth,
+                    planning, and community development.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- BUSINESS INFORMATION CARDS -->
+
+    <section class="business-section">
+
+        <div class="section-heading">
+
+            <p class="eyebrow">COUNTY RESOURCES</p>
+
+            <h2>Business Resources</h2>
+
+            <p>
+                Explore information and opportunities for local businesses.
+            </p>
+
+        </div>
+
+
+        <div class="business-grid">
+
+            <!-- ECONOMIC DEVELOPMENT -->
+
+            <article class="info-card">
+
+                <span class="card-icon">📈</span>
+
+                <h3>Economic Development</h3>
+
+                <p>
+                    Explore economic development information and local opportunities.
+                </p>
+
+                <a href="#" class="card-link">
+                    View Economic Development <span>→</span>
+                </a>
+
+            </article>
+
+
+            <!-- PLANNING AND DEVELOPMENT -->
+
+            <article class="info-card">
+
+                <span class="card-icon">🏗️</span>
+
+                <h3>Planning and Development</h3>
+
+                <p>
+                    Learn about planning, development, and related county resources.
+                </p>
+
+                <a href="#" class="card-link">
+                    View Planning and Development <span>→</span>
+                </a>
+
+            </article>
+
+
+            <!-- BUSINESS RESOURCES -->
+
+            <article class="info-card">
+
+                <span class="card-icon">💼</span>
+
+                <h3>Business Resources</h3>
+
+                <p>
+                    Find helpful information for local business owners and entrepreneurs.
+                </p>
+
+                <a href="#" class="card-link">
+                    Explore Business Resources <span>→</span>
+                </a>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- BUSINESS WELCOME -->
+
+    <section class="business-welcome">
+
+        <div class="welcome-content">
+
+            <p class="eyebrow">GROWING TOGETHER</p>
+
+            <h2>Supporting Macon County's Future</h2>
+
+            <p>
+                Local businesses and economic development
+                help strengthen our community, create opportunities,
+                and support the future of Macon County.
+            </p>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer class="site-footer">
+
+    <h2>MACON COUNTY</h2>
+
+    <p>North Carolina</p>
+
+    <div class="footer-links">
+
+        <a href="index.html">Home</a>
+        <a href="government.html">Government</a>
+        <a href="departments.html">Departments</a>
+        <a href="services.html">Services</a>
+        <a href="residents.html">Residents</a>
+        <a href="business.html">Business</a>
+
+    </div>
+
+    <p class="copyright">
+        © 2026 Macon County Website Redesign Concept.
+        Blue Ridge Web Design Studio.
+    </p>
+
+</footer>
+
+</body>
+</html>

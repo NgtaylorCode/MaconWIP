@@ -1,0 +1,484 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>County Services | Macon County</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+
+        /* SERVICES HERO */
+
+        .services-hero {
+            min-height: 320px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 45px 20px;
+
+            background:
+                linear-gradient(
+                    rgba(27, 42, 74, 0.70),
+                    rgba(27, 42, 74, 0.70)
+                ),
+                url("images/departments-mountains.jpg");
+
+            background-size: cover;
+            background-position: center;
+            color: white;
+        }
+
+        .services-hero .eyebrow {
+            color: #D5EBDD;
+        }
+
+        .services-hero h2 {
+            font-size: 40px;
+            margin: 10px 0;
+            color: white;
+        }
+
+        .services-hero p:last-child {
+            max-width: 650px;
+        }
+
+
+        /* SERVICES INTRODUCTION */
+
+        .services-intro {
+            padding: 65px 30px;
+        }
+
+        .services-intro .content-layout {
+            max-width: 1050px;
+            margin: auto;
+            gap: 45px;
+        }
+
+        .services-intro .eyebrow {
+            margin-bottom: 12px;
+        }
+
+
+        /* SERVICES INFORMATION CARDS */
+
+        .services-section {
+            background-color: #E8EAED;
+            padding: 55px 25px 60px;
+        }
+
+        .services-section .section-heading {
+            margin-bottom: 35px;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 30px;
+            max-width: 1050px;
+            margin: 0 auto;
+        }
+
+        .services-grid .info-card {
+            width: 100%;
+            min-height: 340px;
+            padding: 35px 25px;
+            text-align: center;
+            align-items: center;
+            justify-content: flex-start;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+        }
+
+        .services-grid .info-card:hover {
+            transform: translateY(-4px);
+        }
+
+        .services-grid .card-icon {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .services-grid .info-card h3 {
+            font-size: 21px;
+            margin: 12px 0;
+        }
+
+        .services-grid .info-card p {
+            font-size: 15px;
+            line-height: 1.7;
+            margin: 0;
+            text-align: center;
+        }
+
+
+        /* CARD LINKS */
+
+        .services-grid .card-link {
+            display: block;
+            width: 100%;
+            text-align: right;
+            color: #3A8063;
+            font-weight: bold;
+            font-size: 15px;
+            margin-top: auto;
+            padding-top: 25px;
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+
+        .services-grid .card-link:hover {
+            color: #1B2A4A;
+            text-decoration: underline;
+        }
+
+        .services-grid .card-link span {
+            display: inline-block;
+            transition: transform 0.2s ease;
+        }
+
+        .services-grid .card-link:hover span {
+            transform: translateX(5px);
+        }
+
+
+        /* SERVICES WELCOME */
+
+        .services-welcome {
+            background-color: white;
+            text-align: center;
+            padding: 45px 20px;
+        }
+
+        .services-welcome .welcome-content {
+            max-width: 750px;
+            margin: auto;
+        }
+
+        .services-welcome .eyebrow {
+            margin-bottom: 8px;
+        }
+
+        .services-welcome h2 {
+            color: #1B2A4A;
+            font-size: 27px;
+            margin-bottom: 10px;
+        }
+
+        .services-welcome .button {
+            margin-top: 15px;
+        }
+
+
+        /* TABLET */
+
+        @media (max-width: 850px) {
+
+            .services-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                max-width: 700px;
+            }
+
+        }
+
+
+        /* MOBILE */
+
+        @media (max-width: 650px) {
+
+            .services-hero {
+                min-height: 270px;
+            }
+
+            .services-hero h2 {
+                font-size: 30px;
+            }
+
+            .services-intro {
+                padding: 45px 20px;
+            }
+
+            .services-grid {
+                grid-template-columns: 1fr;
+                max-width: 430px;
+            }
+
+            .services-grid .info-card {
+                min-height: 280px;
+                padding: 30px 25px;
+            }
+
+            .services-section {
+                padding: 40px 18px;
+            }
+
+            .services-welcome {
+                padding: 35px 20px;
+            }
+
+            .services-welcome h2 {
+                font-size: 25px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header class="site-header">
+
+    <div class="header-content">
+
+        <a href="index.html" class="logo">
+
+            <div class="logo-icon">
+                <img src="images/mock-macon-county-north-carolina.png"
+                     alt="Macon County Logo">
+            </div>
+
+            <div>
+                <h1>MACON COUNTY</h1>
+                <p>NORTH CAROLINA</p>
+            </div>
+
+        </a>
+
+    </div>
+
+    <nav class="main-nav" aria-label="Main navigation">
+
+        <a href="index.html">Home</a>
+        <a href="government.html">Government</a>
+        <a href="departments.html">Departments</a>
+        <a href="services.html" class="active">County Services</a>
+        <a href="residents.html">Residents</a>
+        <a href="business.html">Business</a>
+
+    </nav>
+
+</header>
+
+
+<main>
+
+    <!-- SERVICES HERO -->
+
+    <section class="services-hero">
+
+        <p class="eyebrow">MACON COUNTY</p>
+
+        <h2>County Services</h2>
+
+        <p>
+            Find forms, documents, property information,
+            and public notices.
+        </p>
+
+    </section>
+
+
+    <!-- ABOUT COUNTY SERVICES -->
+
+    <section class="section services-intro">
+
+        <div class="content-layout">
+
+            <div>
+
+                <p class="eyebrow">HELPFUL COUNTY RESOURCES</p>
+
+                <h2>About County Services</h2>
+
+                <p>
+                    Macon County provides services and resources
+                    to help residents access important information
+                    and complete everyday county-related tasks.
+                    From forms and documents to property
+                    information and public notices, these
+                    resources help keep the community informed.
+                </p>
+
+                <p>
+                    Explore the available county resources
+                    to find useful information, access important
+                    documents, and stay up to date with
+                    announcements throughout Macon County.
+                </p>
+
+            </div>
+
+            <div class="side-highlight">
+
+                <h3>County Resources</h3>
+
+                <p>
+                    Access helpful county information
+                    and resources in one convenient place.
+                    Find forms, property information,
+                    public notices, and other useful
+                    services for the community.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SERVICES INFORMATION CARDS -->
+
+    <section class="services-section">
+
+        <div class="section-heading">
+
+            <p class="eyebrow">COUNTY RESOURCES</p>
+
+            <h2>Services and Information</h2>
+
+            <p>
+                Access important information and resources
+                in one convenient place.
+            </p>
+
+        </div>
+
+
+        <div class="services-grid">
+
+            <!-- FORMS AND DOCUMENTS -->
+
+            <article class="info-card">
+
+                <span class="card-icon">📄</span>
+
+                <h3>Forms and Documents</h3>
+
+                <p>
+                    Find county forms, applications,
+                    and informational documents.
+                    Access useful paperwork and resources
+                    for county-related needs.
+                </p>
+
+                <a href="#" class="card-link">
+                    View Forms and Documents <span>→</span>
+                </a>
+
+            </article>
+
+
+            <!-- PROPERTY AND TAX INFORMATION -->
+
+            <article class="info-card">
+
+                <span class="card-icon">🏠</span>
+
+                <h3>Property and Tax Information</h3>
+
+                <p>
+                    Explore property-related and county
+                    tax information. Find resources
+                    related to property records,
+                    assessments, and taxes.
+                </p>
+
+                <a href="#" class="card-link">
+                    View Property and Tax Information <span>→</span>
+                </a>
+
+            </article>
+
+
+            <!-- PUBLIC NOTICES -->
+
+            <article class="info-card">
+
+                <span class="card-icon">📢</span>
+
+                <h3>Public Notices</h3>
+
+                <p>
+                    Review public announcements and
+                    important county notices.
+                    Stay informed about updates
+                    and community information.
+                </p>
+
+                <a href="#" class="card-link">
+                    View Public Notices <span>→</span>
+                </a>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- COMMUNITY WELCOME -->
+
+    <section class="services-welcome">
+
+        <div class="welcome-content">
+
+            <p class="eyebrow">WE ARE HERE TO HELP</p>
+
+            <h2>Need Help Finding Something?</h2>
+
+            <p>
+                Explore the county departments page to learn
+                more about the services available throughout
+                Macon County.
+            </p>
+
+            <a href="departments.html" class="button">
+                View Departments →
+            </a>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer class="site-footer">
+
+    <h2>MACON COUNTY</h2>
+
+    <p>North Carolina</p>
+
+    <div class="footer-links">
+
+        <a href="index.html">Home</a>
+        <a href="government.html">Government</a>
+        <a href="departments.html">Departments</a>
+        <a href="services.html">Services</a>
+        <a href="residents.html">Residents</a>
+        <a href="business.html">Business</a>
+
+    </div>
+
+    <p class="copyright">
+        © 2026 Macon County Website Redesign Concept.
+        Created by Blue Ridge Web Design Studio.
+    </p>
+
+</footer>
+
+</body>
+</html>

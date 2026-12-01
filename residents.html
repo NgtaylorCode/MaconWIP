@@ -1,0 +1,496 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Residents | Macon County</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+
+        /* RESIDENTS HERO */
+
+        .residents-hero {
+            min-height: 320px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 45px 20px;
+
+            background:
+                linear-gradient(
+                    rgba(27, 42, 74, 0.70),
+                    rgba(27, 42, 74, 0.70)
+                ),
+                url("images/departments-mountains.jpg");
+
+            background-size: cover;
+            background-position: center;
+            color: white;
+        }
+
+        .residents-hero .eyebrow {
+            color: #D5EBDD;
+        }
+
+        .residents-hero h2 {
+            font-size: 40px;
+            margin: 10px 0;
+            color: white;
+        }
+
+        .residents-hero p:last-child {
+            max-width: 650px;
+        }
+
+
+        /* RESIDENTS INTRODUCTION */
+
+        .residents-intro {
+            padding: 65px 30px;
+        }
+
+        .residents-intro .content-layout {
+            max-width: 1050px;
+            margin: auto;
+            gap: 45px;
+        }
+
+        .residents-intro .eyebrow {
+            margin-bottom: 12px;
+        }
+
+
+        /* RESIDENTS INFORMATION CARDS */
+
+        .residents-section {
+            background-color: #E8EAED;
+            padding: 55px 25px 60px;
+        }
+
+        .residents-section .section-heading {
+            margin-bottom: 35px;
+        }
+
+        .residents-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 30px;
+            max-width: 1050px;
+            margin: 0 auto;
+        }
+
+        .residents-grid .info-card {
+            width: 100%;
+            min-height: 340px;
+            padding: 35px 25px;
+            text-align: center;
+            align-items: center;
+            justify-content: flex-start;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+        }
+
+        .residents-grid .info-card:hover {
+            transform: translateY(-4px);
+        }
+
+        .residents-grid .card-icon {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .residents-grid .info-card h3 {
+            font-size: 21px;
+            margin: 12px 0;
+        }
+
+        .residents-grid .info-card p {
+            font-size: 15px;
+            line-height: 1.7;
+            margin: 0;
+            text-align: center;
+        }
+
+
+        /* CARD LINKS */
+
+        .residents-grid .card-link {
+            display: block;
+            width: 100%;
+            text-align: right;
+            color: #3A8063;
+            font-weight: bold;
+            font-size: 15px;
+            margin-top: auto;
+            padding-top: 25px;
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+
+        .residents-grid .card-link:hover {
+            color: #1B2A4A;
+            text-decoration: underline;
+        }
+
+        .residents-grid .card-link span {
+            display: inline-block;
+            transition: transform 0.2s ease;
+        }
+
+        .residents-grid .card-link:hover span {
+            transform: translateX(5px);
+        }
+
+
+        /* RESIDENTS WELCOME */
+
+        .residents-welcome {
+            background-color: white;
+            text-align: center;
+            padding: 45px 20px;
+        }
+
+        .residents-welcome .welcome-content {
+            max-width: 750px;
+            margin: auto;
+        }
+
+        .residents-welcome .eyebrow {
+            margin-bottom: 8px;
+        }
+
+        .residents-welcome h2 {
+            color: #1B2A4A;
+            font-size: 27px;
+            margin-bottom: 10px;
+        }
+
+
+        /* TABLET */
+
+        @media (max-width: 850px) {
+
+            .residents-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                max-width: 700px;
+            }
+
+        }
+
+
+        /* MOBILE */
+
+        @media (max-width: 650px) {
+
+            .residents-hero {
+                min-height: 270px;
+            }
+
+            .residents-hero h2 {
+                font-size: 30px;
+            }
+
+            .residents-intro {
+                padding: 45px 20px;
+            }
+
+            .residents-grid {
+                grid-template-columns: 1fr;
+                max-width: 430px;
+            }
+
+            .residents-grid .info-card {
+                min-height: 280px;
+                padding: 30px 25px;
+            }
+
+            .residents-section {
+                padding: 40px 18px;
+            }
+
+            .residents-welcome {
+                padding: 35px 20px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header class="site-header">
+
+    <div class="header-content">
+
+        <a href="index.html" class="logo">
+
+            <div class="logo-icon">
+                <img src="images/mock-macon-county-north-carolina.png"
+                     alt="Macon County Logo">
+            </div>
+
+            <div>
+                <h1>MACON COUNTY</h1>
+                <p>NORTH CAROLINA</p>
+            </div>
+
+        </a>
+
+    </div>
+
+    <nav class="main-nav" aria-label="Main navigation">
+
+        <a href="index.html">Home</a>
+        <a href="government.html">Government</a>
+        <a href="departments.html">Departments</a>
+        <a href="services.html">County Services</a>
+        <a href="residents.html" class="active">Residents</a>
+        <a href="business.html">Business</a>
+
+    </nav>
+
+</header>
+
+
+<main>
+
+    <!-- RESIDENTS HERO -->
+
+    <section class="residents-hero">
+
+        <p class="eyebrow">MACON COUNTY</p>
+
+        <h2>Resident Resources</h2>
+
+        <p>
+            Discover services and resources available to Macon County residents.
+        </p>
+
+    </section>
+
+
+    <!-- ABOUT RESIDENT RESOURCES -->
+
+    <section class="section residents-intro">
+
+        <div class="content-layout">
+
+            <div>
+
+                <p class="eyebrow">YOUR COMMUNITY</p>
+
+                <h2>About Resident Resources</h2>
+
+                <p>
+                    Macon County provides services and resources
+                    designed to support residents and strengthen
+                    local communities. From public safety and
+                    health services to recreation and community
+                    programs, these resources help support
+                    everyday life.
+                </p>
+
+                <p>
+                    Explore helpful information for everyday life
+                    in Macon County and discover the services
+                    and resources available to local residents.
+                </p>
+
+            </div>
+
+            <div class="side-highlight">
+
+                <h3>Resident Resources</h3>
+
+                <p>
+                    Explore services and resources available
+                    to Macon County residents. Find information
+                    about community safety, health and wellness,
+                    recreation, and local family resources.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- RESIDENT INFORMATION CARDS -->
+
+    <section class="residents-section">
+
+        <div class="section-heading">
+
+            <p class="eyebrow">COUNTY RESOURCES</p>
+
+            <h2>Resources for Residents</h2>
+
+            <p>
+                Find helpful information for everyday life in Macon County.
+            </p>
+
+        </div>
+
+
+        <div class="residents-grid">
+
+            <!-- PUBLIC SAFETY -->
+
+            <article class="info-card">
+
+                <span class="card-icon">🚔</span>
+
+                <h3>Public Safety</h3>
+
+                <p>
+                    Explore community safety and emergency preparedness information.
+                </p>
+
+                <a href="#" class="card-link">
+                    View Public Safety <span>→</span>
+                </a>
+
+            </article>
+
+
+            <!-- HEALTH SERVICES -->
+
+            <article class="info-card">
+
+                <span class="card-icon">❤️</span>
+
+                <h3>Health Services</h3>
+
+                <p>
+                    Find information about local health and wellness resources.
+                </p>
+
+                <a href="#" class="card-link">
+                    View Health Services <span>→</span>
+                </a>
+
+            </article>
+
+
+            <!-- WASTE AND RECYCLING -->
+
+            <article class="info-card">
+
+                <span class="card-icon">♻️</span>
+
+                <h3>Waste and Recycling</h3>
+
+                <p>
+                    Learn about waste management and recycling resources.
+                </p>
+
+                <a href="#" class="card-link">
+                    View Waste and Recycling <span>→</span>
+                </a>
+
+            </article>
+
+
+            <!-- PARKS AND RECREATION -->
+
+            <article class="info-card">
+
+                <span class="card-icon">🌳</span>
+
+                <h3>Parks and Recreation</h3>
+
+                <p>
+                    Discover outdoor recreation and community activities.
+                </p>
+
+                <a href="#" class="card-link">
+                    View Parks and Recreation <span>→</span>
+                </a>
+
+            </article>
+
+
+            <!-- COMMUNITY RESOURCES -->
+
+            <article class="info-card">
+
+                <span class="card-icon">🤝</span>
+
+                <h3>Community Resources</h3>
+
+                <p>
+                    Explore resources and information supporting local families.
+                </p>
+
+                <a href="#" class="card-link">
+                    View Community Resources <span>→</span>
+                </a>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- COMMUNITY WELCOME -->
+
+    <section class="residents-welcome">
+
+        <div class="welcome-content">
+
+            <p class="eyebrow">YOUR LOCAL GOVERNMENT</p>
+
+            <h2>Building a Stronger Community</h2>
+
+            <p>
+                Macon County is committed to supporting its residents
+                through information, services, and community resources.
+            </p>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer class="site-footer">
+
+    <h2>MACON COUNTY</h2>
+
+    <p>North Carolina</p>
+
+    <div class="footer-links">
+
+        <a href="index.html">Home</a>
+        <a href="government.html">Government</a>
+        <a href="departments.html">Departments</a>
+        <a href="services.html">Services</a>
+        <a href="residents.html">Residents</a>
+        <a href="business.html">Business</a>
+
+    </div>
+
+    <p class="copyright">
+        © 2026 Macon County Website Redesign Concept.
+        Blue Ridge Web Design Studio.
+    </p>
+
+</footer>
+
+</body>
+</html>

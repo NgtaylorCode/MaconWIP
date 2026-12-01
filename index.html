@@ -1,0 +1,489 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Macon County, North Carolina | Home</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+
+<!-- HEADER -->
+
+<header class="site-header">
+
+    <div class="header-content">
+
+        <a href="index.html" class="logo">
+
+            <div class="logo-icon">
+
+                <img src="images/mock-macon-county-north-carolina.png"
+                     alt="Macon County Logo">
+
+            </div>
+
+            <div>
+
+                <h1>MACON COUNTY</h1>
+
+                <p>NORTH CAROLINA</p>
+
+            </div>
+
+        </a>
+
+    </div>
+
+
+    <!-- NAVIGATION -->
+
+    <nav class="main-nav" aria-label="Main navigation">
+
+        <a href="index.html" class="active">Home</a>
+
+        <a href="government.html">Government</a>
+
+        <a href="departments.html">Departments</a>
+
+        <a href="services.html">County Services</a>
+
+        <a href="residents.html">Residents</a>
+
+        <a href="business.html">Business</a>
+
+    </nav>
+
+</header>
+
+
+<main>
+
+
+    <!-- MACON COUNTY HERO SLIDESHOW -->
+
+    <section class="hero-header">
+
+        <!-- BACKGROUND SLIDES -->
+
+        <div class="slide"></div>
+
+        <div class="slide"></div>
+
+        <div class="slide"></div>
+
+        <style>
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  /* Header Container */
+  .hero-header {
+    position: relative;
+    width: 100%;
+    height: 70vh; /* Adjust height as needed (e.g., 500px or 100vh) */
+    overflow: hidden;
+    background-color: #111;
+  }
+
+  /* Individual Slides */
+  .slide {
+    position: absolute;
+    inset: 0;
+    background-size: cover;
+    background-position: center;
+    opacity: 0;
+    animation: fadeSlides 15s infinite; /* 15s total = 5s per slide */
+  }
+
+  /* Cross-fade Animation Math for 3 Slides */
+  @keyframes fadeSlides {
+    0%   { opacity: 0; }
+    8%   { opacity: 1; }  /* Fade in complete */
+    33%  { opacity: 1; }  /* Hold visible */
+    41%  { opacity: 0; }  /* Fade out complete */
+    100% { opacity: 0; }
+  }
+
+    /* Header Container */
+  .hero-header {
+    position: relative;
+    width: 100%;
+    height: 70vh; /* Adjust height as needed (e.g., 500px or 100vh) */
+    overflow: hidden;
+    background-color: #111;
+  }
+
+  /* Individual Slides */
+  .slide {
+    position: absolute;
+    inset: 0;
+    background-size: cover;
+    background-position: center;
+    opacity: 0;
+    animation: fadeSlides 15s infinite; /* 15s total = 5s per slide */
+  }
+
+  /* Replace URLs with your own images */
+ .slide:nth-child(1) {
+    background-image: url('https://images.pexels.com/photos/32302443/pexels-photo-32302443.jpeg');
+    animation-delay: 0s;
+}
+
+.slide:nth-child(2) {
+    background-image: url('https://images.pexels.com/photos/15447948/pexels-photo-15447948.jpeg');
+    animation-delay: 5s;
+}
+
+.slide:nth-child(3) {
+    background-image: url('https://images.pexels.com/photos/9630220/pexels-photo-9630220.jpeg');
+    animation-delay: 10s;
+}
+  /* Header Overlay Content (Text & Nav) */
+  .header-overlay {
+    position: relative;
+    z-index: 2;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #fff;
+      background: linear-gradient(
+        to top,
+        rgba(0, 0, 0, 0.75),
+        rgba(247, 247, 250, 0.201) 70%
+    );
+
+    padding: 20px;
+}
+
+  .header-overlay h1 {
+    font-family: sans-serif;
+    font-size: 3rem;
+    margin-bottom: 10px;
+  }
+
+  .header-overlay p {
+    font-family: sans-serif;
+    font-size: 1.2rem;
+  }
+</style>
+</head>
+
+</html>
+
+        <!-- HERO CONTENT -->
+
+        <div class="header-overlay">
+
+            <p class="eyebrow">
+                WELCOME TO MACON COUNTY
+            </p>
+
+            <h1>
+                Your County. Your Community. Your Connection.
+            </h1>
+
+            <p>
+                Discover county services, community resources,
+                government information, and opportunities
+                throughout beautiful Macon County, North Carolina.
+            </p>
+
+            <a href="services.html" class="button">
+                Explore County Services
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- EXPLORE COUNTY SECTION -->
+
+    <section class="section">
+
+        <div class="section-heading">
+
+            <p class="eyebrow">EXPLORE MACON COUNTY</p>
+
+            <h2>How Can We Help You?</h2>
+
+            <p>
+                Find information, resources, and services
+                available throughout Macon County.
+            </p>
+
+        </div>
+
+
+        <div class="card-grid">
+
+
+            <!-- GOVERNMENT -->
+
+            <article class="info-card">
+
+                <span class="card-icon">🏛️</span>
+
+                <h3>County Government</h3>
+
+                <p>
+                    Learn about county leadership, elected
+                    officials, the Board of Commissioners,
+                    and public meetings.
+                </p>
+
+                <a href="government.html">
+                    Explore Government →
+                </a>
+
+            </article>
+
+
+            <!-- DEPARTMENTS -->
+
+            <article class="info-card">
+
+                <span class="card-icon">📋</span>
+
+                <h3>County Departments</h3>
+
+                <p>
+                    Find county departments, office information,
+                    contact details, and the services they provide.
+                </p>
+
+                <a href="departments.html">
+                    Explore Departments →
+                </a>
+
+            </article>
+
+
+            <!-- SERVICES -->
+
+            <article class="info-card">
+
+                <span class="card-icon">📄</span>
+
+                <h3>County Services</h3>
+
+                <p>
+                    Access county forms, applications, public
+                    information, documents, and available services.
+                </p>
+
+                <a href="services.html">
+                    Explore Services →
+                </a>
+
+            </article>
+
+
+            <!-- RESIDENTS -->
+
+            <article class="info-card">
+
+                <span class="card-icon">🏡</span>
+
+                <h3>For Residents</h3>
+
+                <p>
+                    Discover community resources, resident
+                    information, family programs, and helpful
+                    local services.
+                </p>
+
+                <a href="residents.html">
+                    Explore Resident Resources →
+                </a>
+
+            </article>
+
+
+            <!-- BUSINESS -->
+
+            <article class="info-card">
+
+                <span class="card-icon">💼</span>
+
+                <h3>Business</h3>
+
+                <p>
+                    Explore local business resources, economic
+                    development, and opportunities throughout
+                    Macon County.
+                </p>
+
+                <a href="business.html">
+                    Explore Business Resources →
+                </a>
+
+            </article>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- COMMUNITY SECTION -->
+
+    <section class="welcome-section">
+
+        <div class="welcome-content">
+
+            <p class="eyebrow">OUR COMMUNITY</p>
+
+            <h2>
+                A Beautiful Place to Live, Work, and Grow
+            </h2>
+
+            <p>
+                Macon County is home to mountain landscapes,
+                welcoming communities, local businesses, and
+                opportunities for residents and visitors alike.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- COUNTY INFORMATION SECTION -->
+
+    <section class="section">
+
+        <div class="section-heading">
+
+            <p class="eyebrow">STAY CONNECTED</p>
+
+            <h2>Stay Informed</h2>
+
+            <p>
+                Stay connected with county information
+                and community resources.
+            </p>
+
+        </div>
+
+
+        <div class="card-grid">
+
+
+            <!-- PUBLIC INFORMATION -->
+
+            <article class="info-card">
+
+                <h3>Public Information</h3>
+
+                <p>
+                    Find county announcements, public notices,
+                    and important community information.
+                </p>
+
+                <a href="services.html">
+                    Learn More →
+                </a>
+
+            </article>
+
+
+            <!-- COMMUNITY RESOURCES -->
+
+            <article class="info-card">
+
+                <h3>Community Resources</h3>
+
+                <p>
+                    Discover helpful resources and information
+                    available to Macon County residents.
+                </p>
+
+                <a href="residents.html">
+                    Explore Resources →
+                </a>
+
+            </article>
+
+
+            <!-- ECONOMIC DEVELOPMENT -->
+
+            <article class="info-card">
+
+                <h3>Economic Development</h3>
+
+                <p>
+                    Learn about local business resources,
+                    development opportunities, and growth.
+                </p>
+
+                <a href="business.html">
+                    Business Resources →
+                </a>
+
+            </article>
+
+
+        </div>
+
+    </section>
+
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer class="site-footer">
+
+    <h2>MACON COUNTY</h2>
+
+    <p>North Carolina</p>
+
+
+    <div class="footer-links">
+
+        <a href="index.html">Home</a>
+
+        <a href="government.html">Government</a>
+
+        <a href="departments.html">Departments</a>
+
+        <a href="services.html">Services</a>
+
+        <a href="residents.html">Residents</a>
+
+        <a href="business.html">Business</a>
+
+    </div>
+
+
+    <p class="copyright">
+
+        © 2026 Macon County Website Redesign Concept.
+        Created by Blue Ridge Web Design Studio.
+
+    </p>
+
+</footer>
+
+
+</body>
+
+</html>

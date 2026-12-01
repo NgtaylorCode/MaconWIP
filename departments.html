@@ -1,0 +1,491 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Departments | Macon County</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+
+        /* DEPARTMENTS HERO */
+
+        .department-hero {
+            min-height: 320px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 45px 20px;
+
+            background:
+                linear-gradient(
+                    rgba(27, 42, 74, 0.70),
+                    rgba(27, 42, 74, 0.70)
+                ),
+                url("images/departments-mountains.jpg");
+
+            background-size: cover;
+            background-position: center;
+            color: white;
+        }
+
+        .department-hero .eyebrow {
+            color: #D5EBDD;
+        }
+
+        .department-hero h2 {
+            font-size: 40px;
+            margin: 10px 0;
+            color: white;
+        }
+
+        .department-hero p:last-child {
+            max-width: 650px;
+        }
+
+
+        /* DEPARTMENTS INTRODUCTION */
+
+        .department-intro {
+            padding: 65px 30px;
+        }
+
+        .department-intro .content-layout {
+            max-width: 1050px;
+            margin: auto;
+            gap: 45px;
+        }
+
+        .department-intro .eyebrow {
+            margin-bottom: 12px;
+        }
+
+
+        /* DEPARTMENT INFORMATION CARDS */
+
+        .department-section {
+            background-color: #E8EAED;
+            padding: 55px 25px 60px;
+        }
+
+        .department-section .section-heading {
+            margin-bottom: 35px;
+        }
+
+        .department-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 25px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .department-grid .info-card {
+            width: 100%;
+            min-height: 340px;
+            padding: 35px 22px;
+            text-align: center;
+            align-items: center;
+            justify-content: flex-start;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+        }
+
+        .department-grid .info-card:hover {
+            transform: translateY(-4px);
+        }
+
+        .department-grid .card-icon {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .department-grid .info-card h3 {
+            font-size: 21px;
+            margin: 12px 0;
+        }
+
+        .department-grid .info-card p {
+            font-size: 15px;
+            line-height: 1.7;
+            margin: 0;
+            text-align: center;
+        }
+
+
+        /* CARD LINKS */
+
+        .department-grid .card-link {
+            display: block;
+            width: 100%;
+            text-align: right;
+            color: #3A8063;
+            font-weight: bold;
+            font-size: 15px;
+            margin-top: auto;
+            padding-top: 25px;
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+
+        .department-grid .card-link:hover {
+            color: #1B2A4A;
+            text-decoration: underline;
+        }
+
+        .department-grid .card-link span {
+            display: inline-block;
+            transition: transform 0.2s ease;
+        }
+
+        .department-grid .card-link:hover span {
+            transform: translateX(5px);
+        }
+
+
+        /* DEPARTMENT WELCOME */
+
+        .department-welcome {
+            background-color: white;
+            text-align: center;
+            padding: 45px 20px;
+        }
+
+        .department-welcome .welcome-content {
+            max-width: 750px;
+            margin: auto;
+        }
+
+        .department-welcome .eyebrow {
+            margin-bottom: 8px;
+        }
+
+        .department-welcome h2 {
+            color: #1B2A4A;
+            font-size: 27px;
+            margin-bottom: 10px;
+        }
+
+
+        /* TABLET */
+
+        @media (max-width: 850px) {
+
+            .department-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                max-width: 700px;
+            }
+
+        }
+
+
+        /* MOBILE */
+
+        @media (max-width: 650px) {
+
+            .department-hero {
+                min-height: 270px;
+            }
+
+            .department-hero h2 {
+                font-size: 30px;
+            }
+
+            .department-intro {
+                padding: 45px 20px;
+            }
+
+            .department-grid {
+                grid-template-columns: 1fr;
+                max-width: 430px;
+            }
+
+            .department-grid .info-card {
+                min-height: 280px;
+                padding: 30px 25px;
+            }
+
+            .department-section {
+                padding: 40px 18px;
+            }
+
+            .department-welcome {
+                padding: 35px 20px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header class="site-header">
+
+    <div class="header-content">
+
+        <a href="index.html" class="logo">
+
+            <div class="logo-icon">
+                <img src="images/mock-macon-county-north-carolina.png"
+                     alt="Macon County Logo">
+            </div>
+
+            <div>
+                <h1>MACON COUNTY</h1>
+                <p>NORTH CAROLINA</p>
+            </div>
+
+        </a>
+
+    </div>
+
+    <nav class="main-nav" aria-label="Main navigation">
+
+        <a href="index.html">Home</a>
+        <a href="government.html">Government</a>
+        <a href="departments.html" class="active">Departments</a>
+        <a href="services.html">County Services</a>
+        <a href="residents.html">Residents</a>
+        <a href="business.html">Business</a>
+
+    </nav>
+
+</header>
+
+
+<main>
+
+    <!-- DEPARTMENTS HERO -->
+
+    <section class="department-hero">
+
+        <p class="eyebrow">MACON COUNTY</p>
+
+        <h2>County Departments</h2>
+
+        <p>
+            Discover the departments that provide essential services to Macon County residents.
+        </p>
+
+    </section>
+
+
+    <!-- ABOUT DEPARTMENTS -->
+
+    <section class="section department-intro">
+
+        <div class="content-layout">
+
+            <div>
+
+                <p class="eyebrow">SERVING OUR COMMUNITY</p>
+
+                <h2>About County Departments</h2>
+
+                <p>
+                    Macon County departments work together
+                    to support local government operations
+                    and provide important resources to the
+                    community. Each department has different
+                    responsibilities that contribute to
+                    the daily needs of county residents.
+                </p>
+
+                <p>
+                    From financial management and public
+                    health to administration and emergency
+                    services, these departments help support
+                    a safe, healthy, and connected community.
+                </p>
+
+            </div>
+
+            <div class="side-highlight">
+
+                <h3>Department Information</h3>
+
+                <p>
+                    Explore the departments below to learn
+                    about their responsibilities and the
+                    important work they do to serve
+                    Macon County.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- DEPARTMENT INFORMATION CARDS -->
+
+    <section class="department-section">
+
+        <div class="section-heading">
+
+            <p class="eyebrow">COUNTY ORGANIZATION</p>
+
+            <h2>Our Departments</h2>
+
+            <p>
+                Learn more about the four departments
+                serving our community.
+            </p>
+
+        </div>
+
+
+        <div class="department-grid">
+
+            <!-- ADMINISTRATION -->
+
+            <article class="info-card">
+
+                <span class="card-icon">🏢</span>
+
+                <h3>Administration</h3>
+
+                <p>
+                    Supports daily county operations,
+                    coordinates government activities,
+                    and helps manage county policies
+                    and services.
+                </p>
+
+                <a href="#" class="card-link">
+                    View Administration <span>→</span>
+                </a>
+
+            </article>
+
+
+            <!-- FINANCE -->
+
+            <article class="info-card">
+
+                <span class="card-icon">💰</span>
+
+                <h3>Finance</h3>
+
+                <p>
+                    Manages county budgeting, accounting,
+                    financial reporting, and responsible
+                    use of public funds.
+                </p>
+
+                <a href="#" class="card-link">
+                    View Finance Services <span>→</span>
+                </a>
+
+            </article>
+
+
+            <!-- PUBLIC HEALTH -->
+
+            <article class="info-card">
+
+                <span class="card-icon">❤️</span>
+
+                <h3>Public Health</h3>
+
+                <p>
+                    Promotes community wellness through
+                    health education, preventive care,
+                    and public health programs.
+                </p>
+
+                <a href="#" class="card-link">
+                    View Health Services <span>→</span>
+                </a>
+
+            </article>
+
+
+            <!-- EMERGENCY SERVICES -->
+
+            <article class="info-card">
+
+                <span class="card-icon">🚒</span>
+
+                <h3>Emergency Services</h3>
+
+                <p>
+                    Supports public safety through
+                    emergency preparedness, response
+                    coordination, and community protection.
+                </p>
+
+                <a href="#" class="card-link">
+                    View Emergency Services <span>→</span>
+                </a>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- COMMUNITY WELCOME -->
+
+    <section class="department-welcome">
+
+        <div class="welcome-content">
+
+            <p class="eyebrow">WORKING TOGETHER</p>
+
+            <h2>Here to Serve Macon County</h2>
+
+            <p>
+                Each department plays an important role
+                in supporting county operations and
+                meeting the needs of our community.
+                Together, they help make Macon County
+                a better place to live and work.
+            </p>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer class="site-footer">
+
+    <h2>MACON COUNTY</h2>
+
+    <p>North Carolina</p>
+
+    <div class="footer-links">
+
+        <a href="index.html">Home</a>
+        <a href="government.html">Government</a>
+        <a href="departments.html">Departments</a>
+        <a href="services.html">Services</a>
+        <a href="residents.html">Residents</a>
+        <a href="business.html">Business</a>
+
+    </div>
+
+    <p class="copyright">
+        © 2026 Macon County Website Redesign Concept.
+        Created by Blue Ridge Web Design Studio.
+    </p>
+
+</footer>
+
+</body>
+</html>
